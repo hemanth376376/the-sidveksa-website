@@ -28,7 +28,7 @@ export default function Footer() {
           {/* Col 1: Brand */}
           <div className="flex flex-col gap-4">
             <img
-              src="/airo-assets/images/logo/horizontal"
+              src="/airo-assets/images/logo/horizontal.jpg"
               alt="Sidveksa"
               className="block h-auto max-h-10 w-auto max-w-[140px] object-contain self-start"
               loading="lazy"

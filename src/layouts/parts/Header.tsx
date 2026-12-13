@@ -40,7 +40,7 @@ export default function Header() {
         {/* Logo */}
         <Link to="/" className="flex items-center gap-3 shrink-0">
           <img
-            src="/airo-assets/images/logo/horizontal"
+            src="/airo-assets/images/logo/horizontal.jpg"
             alt="Sidveksa"
             className="block h-auto max-h-10 md:max-h-12 w-auto max-w-[160px] object-contain self-center"
             loading="eager"
