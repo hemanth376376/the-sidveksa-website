@@ -370,9 +370,6 @@ export default function HomePage() {
                         <span className="text-xs font-semibold px-3 py-1.5 rounded-full backdrop-blur-sm border border-border" style={{ background: 'hsl(var(--background) / 0.6)', color: 'hsl(var(--secondary))' }}>
                           <span>{item.category}</span>
                         </span>
-                        <span className="text-xs font-semibold px-3 py-1.5 rounded-full backdrop-blur-sm border" style={{ background: 'hsl(var(--background) / 0.6)', color: 'hsl(var(--accent))', borderColor: 'hsl(var(--accent) / 0.4)' }}>
-                          <span>Demo Project</span>
-                        </span>
                       </div>
                     </div>
 
