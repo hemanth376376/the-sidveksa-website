@@ -3,6 +3,11 @@ import react from '@vitejs/plugin-react';
 import fs from 'node:fs';
 
 export default defineConfig({
+  server: {
+    proxy: {
+      '/api': 'http://127.0.0.1:3001',
+    },
+  },
   plugins: [
     react(),
     {

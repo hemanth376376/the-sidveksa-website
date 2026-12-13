@@ -23,10 +23,10 @@ const SERVICE_ICONS: Record<string, LucideIcon> = {
 const WHY_ICONS: LucideIcon[] = [Cpu, Smartphone, Zap, TrendingUp, Headphones, Wallet];
 
 const PROJECT_IMAGES = [
-  '/airo-assets/images/pages/home/work-fashion',
-  '/airo-assets/images/pages/home/work-marketplace',
-  '/airo-assets/images/pages/home/work-ai',
-  '/airo-assets/images/pages/home/work-d2c',
+  '/airo-assets/images/pages/home/work-fashion.jpg',
+  '/airo-assets/images/pages/home/work-marketplace.jpg',
+  '/airo-assets/images/pages/home/work-ai.jpg',
+  '/airo-assets/images/pages/home/work-d2c.jpg',
 ];
 
 const SERVICE_OPTIONS = ['Custom Website Development', 'E-Commerce Website Development', 'AI Integration & Automation', 'API Integration', 'UI/UX Design', 'Website Hosting & Deployment', 'Other'];
@@ -103,9 +103,8 @@ export default function HomePage() {
 
     setStatus('sending');
     try {
-      // Field mapping: only the description textarea goes in messages_attributes[0].body.
-      // Other fields go into conversation.data as { Label: value } pairs.
-      await fetch('/api/contact/contact', {
+      // Submit to the server-side WhatsApp Cloud API endpoint.
+      const response = await fetch('/api/contact/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -120,6 +119,10 @@ export default function HomePage() {
           user: { email, name },
         }),
       });
+      if (!response.ok) {
+        const result = await response.json().catch(() => null);
+        throw new Error(result?.error || 'WhatsApp API request failed');
+      }
       setStatus('success');
       form.reset();
       setService('');
@@ -148,7 +151,7 @@ export default function HomePage() {
         <section className="relative min-h-screen flex items-center overflow-hidden pt-24 pb-16">
           <div className="absolute inset-0 z-0">
             <img
-              src="/airo-assets/images/pages/home/hero"
+              src="/airo-assets/images/pages/home/hero.jpg"
               alt=""
               width={1920}
               height={1080}
@@ -241,7 +244,7 @@ export default function HomePage() {
 
               <motion.div variants={fadeUp} className="relative rounded-2xl overflow-hidden border border-border">
                 <img
-                  src="/airo-assets/images/pages/home/about"
+                  src="/airo-assets/images/pages/home/about.jpg"
                   alt="Sidveksa studio at work — engineering digital products"
                   width={800}
                   height={600}
