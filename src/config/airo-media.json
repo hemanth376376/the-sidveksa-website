@@ -1,0 +1,391 @@
+{
+  "logo/horizontal": {
+    "mediaType": "logo",
+    "currentUrl": "/airo-assets/uploads/logo-horizontal-0045b2f3.jpg",
+    "searchQuery": "",
+    "alternatives": [
+      "https://sidveksa.netlify.app/favicon.ico"
+    ],
+    "userModified": true,
+    "createdAt": "2026-11-03T15:19:56.548Z",
+    "lastUpdated": "2026-11-03T15:20:53.267Z",
+    "uploadSources": {
+      "/airo-assets/uploads/logo-horizontal-0045b2f3.jpg": "a15ebeec09915b3ff582e97201e23446.jpg"
+    },
+    "uploadContentHash": "f669f22d52fa59e8a41c38918887c2ed00114bb03227d43a3768a5fff655cee7",
+    "naturalOrientation": "square",
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-horizontal-0045b2f3.jpg",
+    "surfaceMode": "light"
+  },
+  "pages/home/work-fashion": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2233371475",
+    "searchQuery": "fashion lifestyle luxury ecommerce catalog product photography dark",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1323570816",
+      "https://img1.wsimg.com/isteam/getty/1273234288"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-03T15:20:40.262Z",
+    "lastUpdated": "2026-11-03T15:20:40.262Z",
+    "gettyId": "2233371475",
+    "alternativeGettyIds": [
+      "1323570816",
+      "1273234288"
+    ]
+  },
+  "pages/home/work-d2c": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2183747702",
+    "searchQuery": "modern ecommerce website UI product page dark premium",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2280089031",
+      "https://img1.wsimg.com/isteam/getty/1428271936"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-03T15:20:40.587Z",
+    "lastUpdated": "2026-11-03T15:20:40.587Z",
+    "gettyId": "2183747702",
+    "alternativeGettyIds": [
+      "2280089031",
+      "1428271936"
+    ]
+  },
+  "pages/home/hero": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2204989191",
+    "searchQuery": "dark abstract digital technology 3D geometric workspace",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2182737739",
+      "https://img1.wsimg.com/isteam/getty/2193022935",
+      "https://img1.wsimg.com/isteam/getty/2183584414"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-03T15:20:40.863Z",
+    "lastUpdated": "2026-11-03T15:20:40.863Z",
+    "gettyId": "2204989191",
+    "alternativeGettyIds": [
+      "2182737739",
+      "2193022935",
+      "2183584414"
+    ]
+  },
+  "pages/home/about": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1795018281",
+    "searchQuery": "developer studio workspace focused coding dark modern",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1469706272",
+      "https://img1.wsimg.com/isteam/getty/1469706481",
+      "https://img1.wsimg.com/isteam/getty/2201742488"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-03T15:20:41.144Z",
+    "lastUpdated": "2026-11-03T15:20:41.144Z",
+    "gettyId": "1795018281",
+    "alternativeGettyIds": [
+      "1469706272",
+      "1469706481",
+      "2201742488"
+    ]
+  },
+  "pages/home/service-ai": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2239914663",
+    "searchQuery": "artificial intelligence automation data flow dark abstract",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2168673275",
+      "https://img1.wsimg.com/isteam/getty/2166499240"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-03T15:20:41.493Z",
+    "lastUpdated": "2026-11-03T15:20:41.493Z",
+    "gettyId": "2239914663",
+    "alternativeGettyIds": [
+      "2168673275",
+      "2166499240"
+    ]
+  },
+  "pages/home/work-ai": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2283308196",
+    "searchQuery": "AI powered store smart recommendations digital technology dark",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2283138737",
+      "https://img1.wsimg.com/isteam/getty/2294159713"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-03T15:20:41.780Z",
+    "lastUpdated": "2026-11-03T15:20:41.780Z",
+    "gettyId": "2283308196",
+    "alternativeGettyIds": [
+      "2283138737",
+      "2294159713"
+    ]
+  },
+  "pages/home/service-3d": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2046562681",
+    "searchQuery": "3D render abstract geometric shapes dark immersive digital",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2204989191",
+      "https://img1.wsimg.com/isteam/getty/1894688500"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-03T15:20:42.065Z",
+    "lastUpdated": "2026-11-03T15:20:42.065Z",
+    "gettyId": "2046562681",
+    "alternativeGettyIds": [
+      "2204989191",
+      "1894688500"
+    ]
+  },
+  "pages/home/service-ecommerce": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1830814493",
+    "searchQuery": "abstract code dark technology digital network",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2271517152",
+      "https://img1.wsimg.com/isteam/getty/2226611713"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-03T15:20:42.082Z",
+    "lastUpdated": "2026-11-03T15:20:42.082Z",
+    "gettyId": "1830814493",
+    "alternativeGettyIds": [
+      "2271517152",
+      "2226611713"
+    ]
+  },
+  "pages/home/work-marketplace": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2291397860",
+    "searchQuery": "marketplace platform dashboard multi vendor digital commerce",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2250627743",
+      "https://img1.wsimg.com/isteam/getty/2206651003"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-03T15:20:42.098Z",
+    "lastUpdated": "2026-11-03T15:20:42.098Z",
+    "gettyId": "2291397860",
+    "alternativeGettyIds": [
+      "2250627743",
+      "2206651003"
+    ]
+  },
+  "logo/primary": {
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-primary-1ee6c8e1.png",
+    "surfaceMode": "light",
+    "currentUrl": "/airo-assets/uploads/logo-primary-1ee6c8e1.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-primary-1ee6c8e1.png": "a15ebeec09915b3ff582e97201e23446.jpg"
+    },
+    "uploadContentHash": "f669f22d52fa59e8a41c38918887c2ed00114bb03227d43a3768a5fff655cee7",
+    "createdAt": "2026-11-03T15:20:53.268Z",
+    "lastUpdated": "2026-11-03T15:20:53.268Z",
+    "naturalOrientation": "square"
+  },
+  "logo/vertical": {
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-vertical-d30333c1.png",
+    "surfaceMode": "light",
+    "currentUrl": "/airo-assets/uploads/logo-vertical-d30333c1.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-vertical-d30333c1.png": "a15ebeec09915b3ff582e97201e23446.jpg"
+    },
+    "uploadContentHash": "f669f22d52fa59e8a41c38918887c2ed00114bb03227d43a3768a5fff655cee7",
+    "createdAt": "2026-11-03T15:20:53.268Z",
+    "lastUpdated": "2026-11-03T15:20:53.268Z",
+    "naturalOrientation": "vertical"
+  },
+  "logo/favicon": {
+    "lightSurfaceUrl": "/airo-assets/uploads/logo-favicon-c16169ca.png",
+    "surfaceMode": "light",
+    "currentUrl": "/airo-assets/uploads/logo-favicon-c16169ca.png",
+    "userModified": true,
+    "mediaType": "logo",
+    "searchQuery": "",
+    "alternatives": [],
+    "uploadSources": {
+      "/airo-assets/uploads/logo-favicon-c16169ca.png": "a15ebeec09915b3ff582e97201e23446.jpg"
+    },
+    "uploadContentHash": "f669f22d52fa59e8a41c38918887c2ed00114bb03227d43a3768a5fff655cee7",
+    "createdAt": "2026-11-03T15:20:53.268Z",
+    "lastUpdated": "2026-11-03T15:20:53.268Z"
+  },
+  "pages/home/brochure-uxui": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2164339314",
+    "searchQuery": "ux ui designer wireframes mobile app interface screens",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2232528265",
+      "https://img1.wsimg.com/isteam/getty/2169040479"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-07T17:50:58.599Z",
+    "lastUpdated": "2026-11-07T17:50:58.599Z",
+    "gettyId": "2164339314",
+    "alternativeGettyIds": [
+      "2232528265",
+      "2169040479"
+    ]
+  },
+  "pages/home/brochure-ecommerce-dev": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2280883924",
+    "searchQuery": "ecommerce online store website on laptop modern dark",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1243494952",
+      "https://img1.wsimg.com/isteam/getty/2301606601"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-07T17:50:59.089Z",
+    "lastUpdated": "2026-11-07T17:50:59.089Z",
+    "gettyId": "2280883924",
+    "alternativeGettyIds": [
+      "1243494952",
+      "2301606601"
+    ]
+  },
+  "pages/home/food-storing": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2249223133",
+    "searchQuery": "cold storage warehouse food storage shelves inventory",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2253165785",
+      "https://img1.wsimg.com/isteam/getty/2267391702"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-07T17:50:59.099Z",
+    "lastUpdated": "2026-11-07T17:50:59.099Z",
+    "gettyId": "2249223133",
+    "alternativeGettyIds": [
+      "2253165785",
+      "2267391702"
+    ]
+  },
+  "pages/home/brochure-d2c-launch": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2243887744",
+    "searchQuery": "premium brand packaging products flat lay dark moody",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1179597145",
+      "https://img1.wsimg.com/isteam/getty/2284934649"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-07T17:51:00.075Z",
+    "lastUpdated": "2026-11-07T17:51:00.075Z",
+    "gettyId": "2243887744",
+    "alternativeGettyIds": [
+      "1179597145",
+      "2284934649"
+    ]
+  },
+  "pages/home/brochure-whatsapp": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2193699221",
+    "searchQuery": "hand holding smartphone chat messaging app close up",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2225011638",
+      "https://img1.wsimg.com/isteam/getty/1569285773"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-07T17:51:00.089Z",
+    "lastUpdated": "2026-11-07T17:51:00.089Z",
+    "gettyId": "2193699221",
+    "alternativeGettyIds": [
+      "2225011638",
+      "1569285773"
+    ]
+  },
+  "pages/home/brochure-3d": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/1588156761",
+    "searchQuery": "3d rendering futuristic virtual store neon abstract",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/1393072580",
+      "https://img1.wsimg.com/isteam/getty/1207470587"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-07T17:51:00.100Z",
+    "lastUpdated": "2026-11-07T17:51:00.100Z",
+    "gettyId": "1588156761",
+    "alternativeGettyIds": [
+      "1393072580",
+      "1207470587"
+    ]
+  },
+  "pages/home/brochure-growth": {
+    "orientations": "horizontal",
+    "graphicalStyles": "photography",
+    "minimumSize": "large",
+    "mediaType": "image",
+    "currentUrl": "https://img1.wsimg.com/isteam/getty/2290328205",
+    "searchQuery": "business growth analytics dashboard charts dark screen",
+    "alternatives": [
+      "https://img1.wsimg.com/isteam/getty/2279017819",
+      "https://img1.wsimg.com/isteam/getty/2287132997"
+    ],
+    "userModified": false,
+    "createdAt": "2026-11-07T17:51:00.113Z",
+    "lastUpdated": "2026-11-07T17:51:00.113Z",
+    "gettyId": "2290328205",
+    "alternativeGettyIds": [
+      "2279017819",
+      "2287132997"
+    ]
+  }
+}
